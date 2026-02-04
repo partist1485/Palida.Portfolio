@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palida Yangyein | Creative Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            500: '#f43f5e', // Rose/Pink
+                            600: '#e11d48',
+                            orange: '#f97316', // Orange
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Outfit"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #f97316 0%, #f43f5e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #f97316 0%, #f43f5e 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .blob {
+            position: absolute;
+            filter: blur(50px);
+            z-index: -1;
+            opacity: 0.6;
+            animation: float 10s infinite ease-in-out;
+        }
+        @keyframes float {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(20px, 30px) rotate(10deg); }
+            100% { transform: translate(0, 0) rotate(0deg); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans selection:bg-brand-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-display font-bold gradient-text tracking-tight">Palida.Y</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-brand-600 transition-colors">About</a>
+                <a href="#skills" class="hover:text-brand-600 transition-colors">Skills</a>
+                <a href="#experience" class="hover:text-brand-600 transition-colors">Experience</a>
+                <a href="#contact" class="px-5 py-2 rounded-full gradient-bg text-white shadow-lg shadow-brand-500/30 hover:shadow-brand-500/50 transition-all transform hover:-translate-y-0.5">Contact Me</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-slate-600">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Blobs -->
+        <div class="blob bg-orange-300 w-96 h-96 rounded-full top-0 left-0 -translate-x-1/2 -translate-y-1/4"></div>
+        <div class="blob bg-pink-300 w-80 h-80 rounded-full bottom-0 right-0 translate-x-1/3 translate-y-1/4"></div>
+
+        <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-orange-50 border border-orange-100 text-orange-600 text-sm font-semibold tracking-wide uppercase">
+                    Available for Work
+                </div>
+                <h1 class="text-5xl lg:text-7xl font-display font-bold leading-tight">
+                    Hello, I'm <br>
+                    <span class="gradient-text">Palida Yangyein</span>
+                </h1>
+                <p class="text-xl text-slate-600 max-w-lg leading-relaxed">
+                    A creative <strong>Graphic Designer</strong> with a background in Jewelry Design. Experienced in promotional media, video editing, and branding identity.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#contact" class="px-8 py-4 rounded-full gradient-bg text-white font-semibold shadow-xl shadow-brand-500/30 hover:shadow-brand-500/50 transition-all transform hover:-translate-y-1">
+                        Hire Me
+                    </a>
+                    <a href="#portfolio" class="px-8 py-4 rounded-full bg-white text-slate-700 font-semibold border border-slate-200 hover:border-brand-500 hover:text-brand-600 transition-all">
+                        View Portfolio
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="relative z-10 w-full aspect-square max-w-md mx-auto rounded-[2rem] overflow-hidden shadow-2xl bg-white p-2">
+                    <!-- Placeholder for User Image -->
+                    <div class="w-full h-full bg-slate-100 rounded-[1.5rem] flex items-center justify-center overflow-hidden relative group">
+                         <div class="absolute inset-0 bg-gradient-to-tr from-orange-400 to-pink-500 opacity-20 group-hover:opacity-30 transition-opacity"></div>
+                         <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Palida&backgroundColor=ffdfbf" alt="Palida Yangyein" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+                <!-- Decorative Elements -->
+                <div class="absolute -z-10 top-10 -right-10 w-full h-full border-2 border-brand-500/20 rounded-[2rem]"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-display font-bold mb-4">About Me</h2>
+                <div class="w-20 h-1.5 gradient-bg mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="glass-card p-8 md:p-12 rounded-3xl shadow-lg border border-slate-100">
+                <p class="text-lg text-slate-600 leading-8 mb-8 text-center">
+                    "I graduated from university with a degree in <span class="text-brand-600 font-semibold">Jewelry Design</span> and started my first job after graduating, working in <span class="text-brand-600 font-semibold">Graphic Design</span> for a period of 3 years. I have experience in designing company promotional media both offline and online, including video editing for English teaching materials. Now I'm looking for new work experience to further develop myself."
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-6 mt-8">
+                    <div class="bg-orange-50 p-6 rounded-2xl flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-orange-500 shadow-sm">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-800">Education</h3>
+                            <p class="text-sm text-slate-600">B.F.A. Jewelry Design Major</p>
+                            <p class="text-xs text-brand-500 font-semibold">BUU (2nd Class Honors, GPAX 3.58)</p>
+                        </div>
+                    </div>
+                    <div class="bg-pink-50 p-6 rounded-2xl flex items-center space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-pink-500 shadow-sm">
+                            <i class="fas fa-briefcase text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-800">Experience</h3>
+                            <p class="text-sm text-slate-600">3+ Years in Graphic Design</p>
+                            <p class="text-xs text-brand-500 font-semibold">Video Editing & Branding</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-display font-bold mb-2">My Skills</h2>
+                    <p class="text-slate-500">Software & Professional Abilities</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Software Skills -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center"><i class="fas fa-laptop-code mr-3 text-brand-500"></i> Software</h3>
+                    <div class="space-y-4">
+                        <div class="group">
+                            <div class="flex justify-between mb-1">
+                                <span class="font-medium text-slate-700">Adobe Photoshop</span>
+                                <span class="text-xs text-slate-400">Photo Editing & Retouching</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                                <div class="gradient-bg h-2.5 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between mb-1">
+                                <span class="font-medium text-slate-700">Adobe Illustrator</span>
+                                <span class="text-xs text-slate-400">Digital Illustration</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                                <div class="gradient-bg h-2.5 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between mb-1">
+                                <span class="font-medium text-slate-700">Adobe Premiere Pro</span>
+                                <span class="text-xs text-slate-400">Video Editing</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                                <div class="gradient-bg h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between mb-1">
+                                <span class="font-medium text-slate-700">Procreate</span>
+                                <span class="text-xs text-slate-400">Drawing</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                                <div class="gradient-bg h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between mb-1">
+                                <span class="font-medium text-slate-700">Canva</span>
+                                <span class="text-xs text-slate-400">Quick Design</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                                <div class="gradient-bg h-2.5 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center"><i class="fas fa-star mr-3 text-orange-500"></i> Expertise & Soft Skills</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Branding & Identity Design</span>
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Problem Solving</span>
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Creative Thinking</span>
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Strong Communication</span>
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Collaboration</span>
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Time Management</span>
+                        <span class="px-4 py-2 bg-white rounded-lg shadow-sm border border-slate-100 text-slate-600 font-medium">Digital Illustration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-display font-bold mb-4">Work Experience</h2>
+                <div class="w-20 h-1.5 gradient-bg mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent">
+                
+                <!-- Job 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-300 group-[.is-active]:bg-brand-500 group-[.is-active]:text-white text-slate-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-briefcase text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-3xl bg-white border border-slate-100 shadow-lg group-hover:shadow-xl transition-all duration-300">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-lg text-slate-800">Graphic Designer</h3>
+                            <span class="text-xs font-bold px-2 py-1 rounded bg-brand-100 text-brand-600">2022 - Present</span>
+                        </div>
+                        <div class="text-sm text-slate-500 font-semibold mb-3">MediaKids Academy & Reddot English Language School</div>
+                        <ul class="text-sm text-slate-600 space-y-2 list-disc list-inside">
+                            <li>Designed website content and social media plans (Facebook, IG).</li>
+                            <li>Photographed English camps at schools for promotional sales.</li>
+                            <li>Collaborated with marketing/consultant teams on Ads, posters, and presentation papers.</li>
+                            <li>Assisted senior designers in conceptualizing projects.</li>
+                            <li>Organized orientation courses for foreign teachers annually.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-white text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-video text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-3xl bg-slate-50 border border-slate-100 shadow-md group-hover:shadow-lg transition-all duration-300">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-lg text-slate-800">Video Editor</h3>
+                            <span class="text-xs font-bold px-2 py-1 rounded bg-slate-200 text-slate-600">2020 - 2021</span>
+                        </div>
+                        <div class="text-sm text-slate-500 font-semibold mb-3">MediaKids Academy & Reddot English Language School</div>
+                        <ul class="text-sm text-slate-600 space-y-2 list-disc list-inside">
+                            <li>Planned and edited videos for English teaching materials.</li>
+                            <li>Designed online platforms to promote MediaKids online courses.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-white text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-box-open text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-3xl bg-slate-50 border border-slate-100 shadow-md group-hover:shadow-lg transition-all duration-300">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-lg text-slate-800">Product Designer</h3>
+                            <span class="text-xs font-bold px-2 py-1 rounded bg-slate-200 text-slate-600">July - Sept 2020</span>
+                        </div>
+                        <div class="text-sm text-slate-500 font-semibold mb-3">Tamp Cosmetics Co., Ltd.</div>
+                        <ul class="text-sm text-slate-600 space-y-2 list-disc list-inside">
+                            <li>Designed and developed products.</li>
+                            <li>Designed artwork for social media platforms.</li>
+                            <li>Coordinated with the CEO and sales team.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-white text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="far fa-gem text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-3xl bg-slate-50 border border-slate-100 shadow-md group-hover:shadow-lg transition-all duration-300">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-bold text-lg text-slate-800">Jewelry Designer Intern</h3>
+                            <span class="text-xs font-bold px-2 py-1 rounded bg-slate-200 text-slate-600">June - July 2019</span>
+                        </div>
+                        <div class="text-sm text-slate-500 font-semibold mb-3">Diamond Premium 88 Co., Ltd.</div>
+                        <p class="text-sm text-slate-600">Gained initial industry experience in jewelry design and production processes.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 gradient-bg opacity-5"></div>
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="bg-white rounded-[2.5rem] shadow-2xl overflow-hidden grid md:grid-cols-2">
+                <div class="p-12 flex flex-col justify-between gradient-bg text-white relative overflow-hidden">
+                    <!-- Decorative Circles -->
+                    <div class="absolute top-0 right-0 -mr-10 -mt-10 w-40 h-40 rounded-full bg-white opacity-10"></div>
+                    <div class="absolute bottom-0 left-0 -ml-10 -mb-10 w-40 h-40 rounded-full bg-white opacity-10"></div>
+                    
+                    <div>
+                        <h2 class="text-4xl font-display font-bold mb-4">Let's work together!</h2>
+                        <p class="opacity-90">I'm always open to discussing product design work or partnership opportunities.</p>
+                    </div>
+                    <div class="mt-12 space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-sm">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <span>099-096-1597</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-sm">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span class="break-all">frunsuan2541@gmail.com</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-sm">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <span class="text-sm">40/2432 Preaksa B village, KhlongSam, Khlongluang, Pathumtani 12120</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-12 flex flex-col justify-center items-center text-center">
+                   <h3 class="text-2xl font-bold text-slate-800 mb-6">View Portfolio</h3>
+                   <div class="w-48 h-48 bg-slate-100 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-slate-300">
+                        <!-- Placeholder for QR Code since extracting image directly isn't possible, simulating the space -->
+                        <div class="text-slate-400">
+                            <i class="fas fa-qrcode text-6xl mb-2"></i>
+                            <p class="text-xs">Scan to view work</p>
+                        </div>
+                   </div>
+                   <button class="w-full py-3 rounded-xl bg-slate-800 text-white font-semibold hover:bg-slate-700 transition-colors shadow-lg">
+                       <i class="fas fa-download mr-2"></i> Download Resume
+                   </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-8 border-t border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 text-center text-slate-500 text-sm">
+            <p>&copy; 2024 Palida Yangyein. All rights reserved.</p>
+            <p class="mt-2 text-xs">Designed with <i class="fas fa-heart text-brand-500"></i> based on uploaded resume.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
